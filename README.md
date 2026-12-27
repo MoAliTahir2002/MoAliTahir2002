@@ -32,10 +32,5 @@ A health and fitness app I took from first idea to App Store release. It has 60 
 | Machine learning | scikit-learn, TensorFlow, PyTorch, Gaussian processes, Random Forest, XGBoost, neural networks, forecasting |
 | Software | Git, TypeScript, React Native, REST APIs |
 
-## Experience
-
-**Cora Health**, Patient Administrator. Validated and presented service data using Python and Excel, and designed standardised workflows for 8 services, while handling a reception desk of around 120 patients a day.
-
-**Gaz's Building Solutions**, Engineering Junior. Five years of renovation work, estimating labour and materials for client jobs worth £1k to £20k.
 
 [LinkedIn](https://www.linkedin.com/in/ali-tahir-545607240) | [Combine](https://combineapp.org)
